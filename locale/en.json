@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "User bubble Markdown",
+    "description": "Renders Markdown inside your own message bubbles in DeepSeek Harness Desktop: headings, ordered and unordered lists with nesting, fenced code, inline code, bold, italic, strikethrough, and horizontal rules. It replaces the plain-text renderer of the user-text slot, so text without block syntax keeps its original inline layout. List markers and inline-code background use the brand color token and follow light and dark themes. Nothing is sent anywhere and no model request is added. Turn the plugin off to return to plain-text bubbles. Limits: the host splits user text around its own reference chips, so a list or code fence that spans a chip can break; single-line previews (queue preview, goal command input) also render Markdown."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "dsh-user-bubble-markdown",
+  "version": "1.0.0",
+  "description": "Render Markdown in DeepSeek Harness user message bubbles: headings, ordered and unordered lists, fenced code, and inline emphasis.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "markdown", "chat"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Theworld7/dsh-user-bubble-markdown.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
